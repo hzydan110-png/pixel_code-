@@ -8,6 +8,8 @@ nav{
     height: 50px;
     display: flex;
     align-items: center;
+    display: none;
+    
 }
 .a{
     text-decoration: none;
@@ -22,8 +24,6 @@ nav{
     font-size: 1.5em;
     margin-bottom: auto;
     padding: 20px;
-
-    
 }
 .a2{
     text-decoration: none;
@@ -49,5 +49,45 @@ nav{
 }
 .h1{
     color: #ffffff;
-    margin-left: 400px;
+    margin-left: 400px
 }
+/*Mobie*/
+@media (max-width: 600px) {
+    .nav1{
+         display: flex;
+         align-items: center;
+    }
+    #nav1_h2_1{
+        margin-left: 10px;
+        font-size: 20px;
+
+      
+    }
+    #nav1_h2_2{
+        margin-left: 50px;
+        font-size: 20px;
+        
+    }
+    #nav1_h2_3{
+        margin-left: 60px;
+        font-size: 20px;
+        
+    }
+    #nav1_h1{
+        color: #ffffff;
+        margin-left: 60px;
+    }
+}
+/*Tablet*/
+@media (min-width: 601px) and (max-width:900px) {
+    .nav2{
+        display: flex;
+        align-items: center;
+    }
+    #nav2_h2_1{
+        margin-left: 20px;
+        font-size: 1em;
+        
+    }
+}
+
